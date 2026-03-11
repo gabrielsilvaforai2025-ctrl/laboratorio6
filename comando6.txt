@@ -1,0 +1,605 @@
+ history
+    1  history
+    2  sudo su
+    3  lsblk
+    4  df -h
+    5  sudon shutdown now
+    6  sudo shutdown now
+    7  apt-cache policy 
+    8  clear
+    9  sudo apt update 
+   10  sudo apt upgrade -y
+   11  apt-cache policy
+   12  sudo add-apt-repository ppa:bashtop-monitor/bashtop -y
+   13  sudo apt update 
+   14  sudo add-apt-repository universe
+   15  sudo add-apt-repository --remove ppa:bashtop-monitor/bashtop -y
+   16  sudo apt update
+   17  sudo apt install bashtop -y
+   18  bashtop
+   19  sudo apt purge bashtop -y
+   20  sudo apt autoremove --purge -y 
+   21  clear
+   22  crontab -e
+   23  sudo crontab -l
+   24  clear
+   25  cleare
+   26  clear
+   27  sudo apt update
+   28  sudo apt upgrade -y 
+   29  sudo apt-cache policy
+   30  sudo add-apt-repository universe
+   31  sudo apt install bashtop
+   32  bashtop
+   33  sudo apt purge bashtop -y
+   34  sudo apt autoremove --purge -y
+   35  bashtop
+   36  sudo crontab -e
+   37  journalctl -u cron | tail -n 20
+   38  sudo crontab ls
+   39  sudo crontab -l
+   40  sudo crontab -e
+   41  ls /tmp
+   42  Bash
+   43  clear
+   44  ls /tmp
+   45  echo "rm -rf /tmp/" | at now + 1 minute
+   46  sudo apt intall at
+   47  sudo apt install at
+   48  echo "rm -rf /tmp/" | at now + 1 minute
+   49  ls /tmp
+   50  sudo echo "rm -rf /tmp/" | at now + 1 minute
+   51  ls /tmp
+   52  lsblk
+   53  sudo mkfs.ext4 /dev/nvme0n1
+   54  mkdir -p ~/Desktop/nvme0n1
+   55  sudo mount /dev/nvme0n1 ~/Desktop/nvme0n1
+   56  touch ~/Desktop/nvme0n1/AdrianAlcantara.txt
+   57  sudo touch ~/Desktop/nvme0n1/AdrianAlcantara.txt
+   58  sudo unmount /dev/nvme0n1 
+   59  sudo umount /dev/nvme0n1 
+   60  ls /mnt
+   61  lsblk
+   62  sudo mount /dev/nvme0n1 /mnt
+   63  ls /mnt
+   64  sudo mkfs.ext4 /dev/nvme0n1
+   65  sudo umount /dev/nvme0n1 
+   66  sudo mkfs.ext4 /dev/nvme0n1
+   67  clear
+   68  sudo apt update
+   69  sudo apt upgrade -y
+   70  sudo apt-cache policy
+   71  sudo add-apt-repository universe
+   72  sudo apt update
+   73  sudo apt install bashtop
+   74  bashtop
+   75  sudo apt purge bashtop -y
+   76  sudo apt autoremove --purge -y 
+   77  bashtop\
+   78  bashtop
+   79  sudo crontab -e
+   80  sudo crontab -l
+   81  clear
+   82  ls /tmp
+   83  sudo echo "rm -rf /tmp/* | at now 
+   84  sudo echo "rm -rf /tmp/* | at now + 1 minute
+   85  sudo echo "rm -rf /tmp/* | at now +1 minute
+   86  history
+   87  sudo echo "rm -rf /tmp/" | at now + 1 minute
+   88  ls /tmp
+   89  lsblk
+   90  sudo mkfs.ext4 /dev/nvme0n1
+   91  mkdir -p ~/Desktop/nvme0n1
+   92  sudo mount /dev/nvme0n1 ~/Desktop/nvme0n1/
+   93  sudo touch ~/Desktop/nvme0n1/AdrianAlcantara.txt 
+   94  cd Desktop/\
+   95  cd Desktop
+   96  ls
+   97  cd nvme0n1/
+   98  ls
+   99  sudo umount ~/Desktop/nvme0n1 
+  100  cd ..\
+  101  cd ..
+  102  ls
+  103  sudo umount ~/Desktop/nvme0n1 
+  104  sudo mount /dev/nvme0n1 /mnt
+  105  ls /mnt
+  106  history
+  107  touch comands.txt
+  108  ls
+  109  nano comands.txt 
+  110  sudo /etc/default/grub.d/
+  111  sudo nano /etc/default/grub.d/
+  112  cd /etc/default/grub.d/g
+  113  cd /etc/default/grub.d/
+  114  ls
+  115  ls /etc/default/
+  116  cleaer
+  117  clear
+  118  cd ..
+  119  cd 
+  120  clear
+  121  sudo nano /etc/default/grub
+  122  clear
+  123  sudo nano /etc/default/grub
+  124  sudo update-grup
+  125  sudo update-grub
+  126  sudo nano /etc/default/grub
+  127  sudo update-grub
+  128  sudo nano /etc/default/grub
+  129  sudo update-grub
+  130  sudo nano scriptbackup.txt
+  131  ls
+  132  cd /home
+  133  ls
+  134  cd gabrieljavier/
+  135  ls
+  136  cd Desktop/
+  137  ls
+  138  sudo mkdir backup
+  139  cd ..
+  140  clear
+  141  sudo nano backup.sh
+  142  sudo nano backup_home.sh
+  143  ls
+  144  ./backup_home.sh
+  145  sudo nano backup_home.sh 
+  146  chmod +x backup_home.sh 
+  147  sudo ./backup_home.sh
+  148  sudo chmod +x backup_home.sh 
+  149  ./backup_home.sh
+  150  ls
+  151  nano backup_home.sh 
+  152  sudo nano backup_home.sh 
+  153  ./backup_home.sh
+  154  clear
+  155  ifconfig
+  156  sudo apt install net-tools
+  157  clear
+  158  sudo nano guardar_ifconfig.sh
+  159  echo
+  160  sudo chmod +x guardar_ifconfig.sh 
+  161  ./guardar_ifconfig.sh
+  162  ifconfig
+  163  sudo truncate -s 0 /etc/resolv.conf 
+  164  ifconfig
+  165  ifconfig\
+  166  ifconfig
+  167  sudo systemctl restart NetworkManager
+  168  nmcli connection show --active
+  169  sudo nmcli connection down "netplan-ens33"
+  170  sudo nmcli connection up "netplan-ens33"
+  171  sudo nmcli connection modify "netplan-ens33" ipv4.ignoe-auto-dns no
+  172  sudo nmcli connection modify "netplan-ens33" ipv4.ignore-auto-dns no
+  173  sudo nmcli connection down "netplan-ens33"
+  174  sudo nmcli connection up "netplan-ens33"
+  175  nmcli connection show active
+  176  nmcli connection show --active
+  177  sudo nmcli connection modify "netplan-ens33" ipv4.ignore-auto-dns no
+  178  sudo nmcli connection modify "netplan-ens33" ipv4.dns ""
+  179  sudo nmcli connection modify "netplan-ens33" ipv4.ignore-auto-dns no
+  180  sudo nmcli connection down "netplan-ens33"
+  181  sudo nmcli connection up "netplan-ens33"
+  182  sudo systemctl restart systemd-resolved
+  183  resolvectl status
+  184  ls /etc/netplan
+  185  sudo nano 01-network-manager-all.yaml
+  186  sudo nano 90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  187  sudo nano /etc/netplan/ 90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  188  sudo nano /etc/netplan/90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  189  sudo netplan apply
+  190  sudo nano /etc/netplan/90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  191  sudo nano /etc/netplan/01-network-manager-all.yaml
+  192  sudo netplan apply
+  193  sudo nano /etc/netplan/01-network-manager-all.yaml
+  194  sudo netplan apply
+  195  sudo nano /etc/netplan/90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  196  sudo systemctl restart systemd-resolved
+  197  sudo systemctl restart NetworkManager
+  198  ifconfig
+  199  sudo nano /etc/netplan/90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  200  sudo netplan apply
+  201  sudo rm /etc/netplan/90-NM-14f59568-5076-387a-aef6-10adfcca2e26.yaml
+  202  cd /etc/netplan
+  203  ls
+  204  sudo nano 50-cloud-init.yaml
+  205  sudo nano /etc/netplan/01-network-manager-all.yaml
+  206  sudo systemctl restart NetworkManager
+  207  sudo nmcli device disconnect ens33
+  208  sudo nmcli device connect ens33
+  209  sudo rm 50-cloud-init.yaml
+  210  ls
+  211  sudo nano /etc/netplan/01-network-manager-all.yaml
+  212  sudo chmod 600 /etc/netplan/01-network-manager-all.yaml
+  213  sudo netplan apply
+  214  sudo ip link set ens33 down
+  215  sudo ip link set ens33 up
+  216  ifconfig
+  217  sudo dhclient -v ens33
+  218  sudo nmcli device reapply ens33
+  219  resolvectl status ens33
+  220  sudo nano /etc/netplan/01-network-manager-all.yaml
+  221  sudo systemctl restart NetworkManager
+  222  resolvctl status ens33
+  223  resolvectl status ens33
+  224  ip a
+  225  sudo systemctl restart NetworkManager
+  226  ip a
+  227  ls
+  228  exit
+  229  sudo apt update
+  230  sudo apt install openssh-server -y
+  231  sudo systemctl enable ssh
+  232  sudo systemctl start ssh
+  233  sudo systemctl status ssh
+  234  cd /ssh
+  235  cd ~/.ssh/
+  236  ls
+  237  sudo nano authorized_keys 
+  238  cd ..
+  239  sudo chmod 700 ~/.ssh
+  240  sudo chmod 600 ~/.ssh/authorized_keys 
+  241  sudo nano authorized_keys 
+  242  cd ~/.ssh/
+  243  ls
+  244  nano authorized_keys 
+  245  history
+  246  sudo shutdown now
+  247  ls
+  248  nano laboratorio2.txt 
+  249  cat laboratorio2.txt 
+  250  history
+  251  sudo nano laboratorio2.txt
+  252  sudo shutdown now
+  253  which apache
+  254  which apache2
+  255  clear
+  256  sudo apt update 
+  257  sudo apt install apache2 -y 
+  258  sudo systemctl status apache2
+  259  cd /var/www/
+  260  ls
+  261  sudo mkdir hola
+  262  ls
+  263  cd hola/
+  264  sudo nano index.html
+  265  cd 
+  266  sudo nano /etc/apache2/sites-available/hola.conf
+  267  sudo a2ensite hola.conf
+  268  sudo a2dissite 000-default.conf 
+  269  systemctl reload apache2
+  270  sudo systemctl status apache2
+  271  systemctl reload apache2
+  272  journalctl -xeu apache2.service
+  273  sudo apachectl configtest
+  274  sudo nano /etc/apache2/sites-available/hola.conf
+  275  systemctl reload apache2
+  276  sudo apachectl configtest
+  277  sudo nano /etc/apache2/sites-available/hola.conf
+  278  systemctl reload apache2
+  279  sudo nano /etc/apache2/sites-available/hola.conf
+  280  clear
+  281  sudo mkdir -p /var/www/practica
+  282  cd /var/www/practica/
+  283  ls
+  284  nano index.html
+  285  sudo nano index.html
+  286  sudo nano /etc/apache2/ports.conf 
+  287  sudo nano /etc/apache2/sites-available/practica.conf
+  288  sudo nano /etc/apache2/sites-available/hola.conf 
+  289  sudo nano /etc/apache2/sites-available/practica.conf
+  290  sudo a2ensite practica.conf 
+  291  systemctl reload apache2
+  292  sudo apachectl configtest
+  293  sudo nano /etc/apache2/sites-available/practica.conf
+  294  systemctl reload apache2
+  295  clear
+  296  sudo apt update
+  297  sudo apt install postfix mailutils libsasl2-modules -y
+  298  sudo apt auto-remove postfix
+  299  sudo apt purge 
+  300  sudo apt install postfix mailutils libsasl2-modules -y
+  301  sudo dpkg-reconfigure postfix
+  302  sudo /etc/postfix/main.cf
+  303  sudo nano /etc/postfix/main.cf
+  304  sudo apt get install open-vm-tools-desktop 
+  305  sudo apt-get install open-vm-tools-desktop 
+  306  clear
+  307  sudo nano /etc/postfix/main.cf
+  308  cd /etc/postfix/
+  309  ls
+  310  sudo nano /etc/postfix/main.cf
+  311  sudo nano sasl_password
+  312  sudo postmap /etc/postfix/sasl_password
+  313  sudo nano /etc/postfix/main.cf
+  314  sudo postmap /etc/postfix/sasl_password
+  315  sudo nano /etc/postfix/main.cf
+  316  sudo postmap /etc/postfix/sasl_password
+  317  sudo nano /etc/postfix/main.cf
+  318  sudo postmap /etc/postfix/sasl_password
+  319  sudo systemctl restart postfix
+  320  sudo systemctl status postfix
+  321  echo "Gabriel Javier Matricula:20209568 | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  322  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  323  sudo tail -f /var/log/mail.log
+  324  ls
+  325  sudo chmod 600 /etc/postfix/sasl_passwd
+  326  sudo nano /etc/postfix/main.cf
+  327  sudo postmap /etc/postfix/sasl_password
+  328  sudo systemctl restart postfix
+  329  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  330  sudo tail -f /var/log/mail.log
+  331  sudo nano /etc/postfix/main.cf
+  332  sudo systemctl restart postfix
+  333  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  334  sudo tail -f /var/log/mail.log
+  335  sudo nano /etc/postfix/main.cf
+  336  sudo systemctl restart postfix
+  337  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  338  sudo tail -f /var/log/mail.log
+  339  sudo nano /etc/postfix/main.cf
+  340  sudo systemctl restart postfix
+  341  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  342  sudo tail -f /var/log/mail.log
+  343  sudo nano /etc/postfix/main.cf
+  344  postconf | grep smtp_sasl_password_maps
+  345  sudo nano sasl_password
+  346  postconf | grep smtp_sasl_password_maps
+  347  sudo postmap /etc/postfix/sasl_password
+  348  sudo systemctl restart postfix
+  349  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  350  sudo tail -f /var/log/mail.log
+  351  sudo postmap /etc/postfix/sasl_password
+  352  sudo nano sasl_password
+  353  sudo nano /etc/postfix/main.cf
+  354  sudo systemctl restart postfix
+  355  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  356  sudo tail -f /var/log/mail.log
+  357  sudo nano sasl_password
+  358  sudo postmap /etc/postfix/sasl_password
+  359  sudo systemctl restart postfix
+  360  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  361  sudo tail -f /var/log/mail.log
+  362  sudo nano /etc/postfix/main.cf
+  363  sudo systemctl restart postfix
+  364  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  365  sudo tail -f /var/log/mail.log
+  366  sudo postmap /etc/postfix/sasl_password
+  367  sudo nano sasl_password
+  368  sudo postmap /etc/postfix/sasl_password
+  369  sudo systemctl restart postfix
+  370  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  371  sudo tail -f /var/log/mail.log
+  372  sudo nano sasl_password
+  373  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" javiersilvagabriel12@gmail.com
+  374  sudo tail -f /var/log/mail.log
+  375  sudo chmod 600 sasl_password
+  376  sudo chmod 600 sasl_password.db
+  377  sudo systemctl restart postfix
+  378  sudo nano generic
+  379  sudo postmap generic
+  380  sudo nano /etc/postfix/main.cf
+  381  sudo systemctl restart postfix
+  382  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  383  sudo tail -f /var/log/mail.log
+  384  sudo nano /etc/postfix/main.cf
+  385  sudo systemctl reload postfix
+  386  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  387  sudo tail -f /var/log/mail.log
+  388  sudo nano /etc/postfix/main.cf
+  389  sudo systemctl restart postfix
+  390  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  391  sudo tail -f /var/log/mail.log
+  392  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  393  sudo tail -f /var/log/mail.log
+  394  sudo nano sasl_password
+  395  sudo nano sasl_passwd
+  396  sudo postmap /etc/postfix/sasl_passwd
+  397  sudo chmod 600 sasl_passwd
+  398  ls
+  399  sudo nano /etc/postfix/main.cf
+  400  sudo systemctl restart postfix
+  401  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  402  sudo tail -f /var/log/mail.log
+  403  sudo apt instal libsasl2-modules
+  404  sudo apt install libsasl2-modules
+  405  sudo nano /etc/postfix/main.cf
+  406  sudo systemctl restart postfix
+  407  echo "Gabriel Javier Matricula:20209568" | mail -s "MambruSeFueALaGuerra" rsmuscgroup@gmail.com
+  408  sudo tail -f /var/log/mail.log
+  409  sudo reboot now
+  410  history
+  411  ls
+  412  cd Desktop/
+  413  sudo nano comandoslab4.txt
+  414  ls
+  415  cd Desktop/
+  416  ls
+  417  touch tarea_{1..100}.txt
+  418  cd datosrsync/
+  419  ls
+  420  touch tarea_{1..100}.txt
+  421  cd ..
+  422  ls
+  423  rsync -avz datosrsync ubuntudev@192.168.68.110:/home/ubuntudev/Escritorio
+  424  ls
+  425  nano datosrsync.sh
+  426  chmod +x datosrsync.sh 
+  427  crontab -e 
+  428  cd datosrsync/
+  429  touch prueba_{1..100}.txt
+  430  ls
+  431  cd ..
+  432  ls
+  433  nano datosrsync.sh 
+  434  ssh-keygen
+  435  ssh-copy-id ubuntudev@192.168.68.110
+  436  ssh ubuntudev@192.168.68.110
+  437  sudo systemctl restart cron
+  438  sudo systemctl status cron
+  439  ls
+  440  nano datosrsync.sh 
+  441  ssh ubuntudev@192.168.68.110
+  442  cd datosrsync/
+  443  ls
+  444  touch gabriel_{1..100}.txt
+  445  ls
+  446  clear
+  447  sudo apt install pacemaker corosync crmsh -y
+  448  ssh ubuntudev@192.168.68.110
+  449  sudo passwd hacluster
+  450  sudo nano /etc/host
+  451  sudo nano /etc/hosts
+  452  ip a
+  453  sudo crm cluster init
+  454  sudo crm cluster join ubuntudev
+  455  sudo nano /etc/hosts
+  456  hostname
+  457  sudo nano /etc/hosts
+  458  sudo crm cluster init
+  459  sudo crm cluster join ubuntudev
+  460  sudo crm status
+  461  ssh ubuntudev@192.168.68.110
+  462  sudo crm cluster join ubuntudev-VMware-Virtual-Platform
+  463  sudo systemctl restart corosync
+  464  sudo systemctl restart pacemaker
+  465  ssh ubuntudev@192.168.68.110
+  466  sudo crm status
+  467  sudo crm cluster join ubuntudev-VMware-Virtual-Platform
+  468  sudo systemctl stop pacemaker
+  469  sudo systemctl stop corosync
+  470  sudo systemctl disable pacemaker
+  471  sudo systemctl disable corosync
+  472  sudo rm -rf /etc/corosync/*
+  473  sudo rm -rf /var/lib/pacemaker/*
+  474  sudo rm -rf /var/lib/corosync/*
+  475  ssh ubuntudev@192.168.68.110
+  476  sudo crm cluster init
+  477  sudo crm cluster join server2
+  478  sudo crm status
+  479  sudo systemctl status corosync
+  480  sudo systemctl start corosync
+  481  sudo systemctl start pacemaker
+  482  sudo systemctl status corosync
+  483  sudo systemctl stop pacemaker
+  484  sudo systemctl stop corosync
+  485  sudo apt purge pacemaker corosync crmsh -y
+  486  sudo rm -rf /etc/corosync
+  487  sudo rm -rf /var/lib/pacemaker
+  488  sudo rm -rf /var/lib/corosync
+  489  sudo apt install pacemaker corosync crmsh -y
+  490  ssh ubuntudev@192.168.68.110
+  491  sudo apt install pacemaker corosync crmsh -y
+  492  sudo crm cluster init
+  493  sudo crm cluster join ubuntudev-VMware-Virtual-Platform
+  494  ping ubuntudev-VMware-Virtual-Platform
+  495  sudo passwd hacluster
+  496  ssh ubuntudev@192.168.68.110
+  497  sudo crm status
+  498  ssh ubuntudev@192.168.68.110
+  499  sudo passwd hacluster
+  500  ssh ubuntudev@192.168.68.110
+  501  sudo /etc/hosts
+  502  sudo nano /etc/hosts
+  503  sudo crm status
+  504  ip a
+  505  sudo su
+  506  ssh-keygen -t rsa -b 4096
+  507  ssh-copy-id ubuntudev@192.168.68.116
+  508  ssh-copy-id ubuntudev@192.168.68.110
+  509  ip a
+  510  sudo passwd root
+  511  ssh ubuntudev@192.168.68.110
+  512  sudo passwd root
+  513  sudo nano /etc/ssh/sshd_config
+  514  sudo systemctl restart ssh
+  515  sudo nano /etc/ssh/sshd_config
+  516  ip a
+  517  ssh ubuntudev@192.168.68.111
+  518  rync --version
+  519  rsync --version
+  520  ls
+  521  cd Desktop/
+  522  ls
+  523  mkdir datosrsync
+  524  cd datosrsync/
+  525  touch prueba_{1..100}.txt
+  526  ls
+  527  pwd
+  528  rsync -avz /home/gabrieljavier/Desktop/datosrsync ubuntudev@192.168.1.111:/home/ubuntudev/Escritorio
+  529  rsync -avz /home/gabrieljavier/Desktop/datosrsync ubuntudev@192.168.1.111:/home/ubuntudev/Escritorio/
+  530  ssh ubuntudev@192.168.1.111
+  531  ssh ubuntudev@192.168.68.111
+  532  cleaar
+  533  clear
+  534  cd ..
+  535  rsync --version
+  536  mkdir datosrsync
+  537  ls
+  538  cd datosrsync/
+  539  ls
+  540  touch gabriel_{1..100}.txt
+  541  ls
+  542  cd ..
+  543  rsync -avz /home/gabrieljavier/Desktop/datosrsync ubuntudev@192.168.68.111:/home/ubuntudev/Escritorio/
+  544  nano datosrsync.sh
+  545  chmod +x datosrsync.sh 
+  546  crontab -e
+  547  cd datosrsync/
+  548  ls
+  549  touch adrian_{1..100}.txt
+  550  ls
+  551  cd ..
+  552  ls
+  553  nano datosrsync.sh
+  554  crontab -e
+  555  cd datosrsync/
+  556  ls
+  557  touch itla_{1..100}.txt
+  558  ls
+  559  sudo systemctl stop heartbeat
+  560  sudo apt purge heartbeat
+  561  sudo apt autoremove
+  562  sudo apt install hearbeat -y
+  563  sudo apt install heartbeat -y
+  564  dpkg -l | grep heartbeat
+  565  sudo nano /etc/ha.d/ha.cf
+  566  sudo nano /etc/ha.d/authkeys
+  567  sudo nano /etc/ha.d/haresources
+  568  sudo nano /etc/ha.d/ha.cf
+  569  sudo chmod 600 /etc/ha.d/authkeys
+  570  sudo systemctl enable heartbeat
+  571  sudo systemctl start heartbeat
+  572  sudo nano /etc/ha.d/haresources
+  573  sudo systemctl status heartbeat
+  574  sudo nano /etc/ha.d/haresources
+  575  sudo reboot now 
+  576  ls -l /etc/ha.d/authkeys
+  577  sudo nano /etc/ha.d/authkeys 
+  578  sudo systemctl status heartbeat
+  579  sudo nano /etc/ha.d/haresources
+  580  sudo systemctl restart heartbeat
+  581  sudo systemctl status heartbeat
+  582  sudo systemctl restart heartbeat
+  583  sudo systemctl status heartbeat
+  584  sudo systemctl restart heartbeat
+  585  sudo systemctl status heartbeat
+  586  cd /home/gabrieljavier/Desktop/datosrsync/
+  587  ls
+  588  touch juanpablo_{1..100}.txt
+  589  ls
+  590  crontab -e
+  591  sudo nano /etc/ha.d/ha.cf 
+  592  hostname
+  593  sudo nano /etc/ha.d/authkeys 
+  594  sudo systemctl status heartbeat.service 
+  595  sudo systemctl restart heartbeat.service 
+  596  sudo systemctl status heartbeat.service 
+  597  sudo nano /etc/ha.d/haresources 
+  598  history
+  599  exit
+  600  ip a
+  601  ping localhost
+  602  telnet 192.168.68.116 22
+  603  exit
+  604  history
